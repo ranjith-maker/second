@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;;  
+    font-family: sans-serif;
+    background-color: #f8f9fb;
+}
+      
+.header{
+    height:200px;
+    width: 100%;
+    background-color: rgb(27, 73, 214);
+    text-align: center;
+    padding: 50px;
+    color: #f8f9fb;
+    font-style: italic; 
+}
+
+header, p{
+ padding: 10px;
+}
+
+.about{
+    height: 100px;
+    width: auto;
+    margin: 10px 100px;
+    padding: 20px;
+    background-color: rgb(217, 204, 204);
+    color: black;
+    text-align: center;
+    border-radius: 5px;
+}
+
+ 
+.skills{
+   height:230px;
+   width: auto;
+   text-align: center;
+   font-size: bolder;
+   background-color: rgb(161, 193, 182);
+   margin: 10px 100px;
+   padding: 30px ;
+   border-radius: 5px; 
+}
+
+h2{
+    padding: 5px;
+}
+
+.sk{
+     height:25px;
+     background-color: #f8f9fb;
+     margin: 10px;
+     border-radius: 5px; 
+     font-weight:bold;
+     line-height:10px;
+    
+}
+
+
+.project{
+   height: 200px;
+   background-color: rgb(206, 206, 142);
+   margin: 10px 100px;
+   padding:30px;
+   border-radius: 5px;
+   text-align: center;
+   
+
+}
+
+.Pr{
+  height:25px;
+  background-color: #f8f9fb;
+  margin:10px;
+  border-radius: 5px;
+  line-height: 10px;
+
+
+} 
+
+.Contact{
+    height:200px;
+    width: auto;
+    margin: 10px 100px;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(114, 210, 135);
+    border-radius: 5px;
+}
+
+.cc{
+    height: 20px;
+    background-color: #f8f9fb;
+    text-align: center;
+    margin: 10px;
+    border-radius: 5px;
+}
+ 
+
+.footer{
+height:50px;
+width: 100%;
+color: #f8f9fb;
+background-color: black;
+text-align: center;
+border-radius: 5px;
+margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
